@@ -8,7 +8,13 @@ Dashboard *Business Intelligence* interaktif berbasis **Microsoft Power BI** unt
 
 ---
 
-**Daftar isi:** [Latar Belakang](#latar-belakang) · [KPI per Halaman](#kpi-per-halaman) · [Fitur Dashboard](#fitur-dashboard) · [Alur Kerja](#alur-kerja) · [Dataset](#dataset) · [Teknologi](#teknologi) · [Instalasi](#menjalankan-secara-lokal)
+**Daftar isi:** [Pratinjau](#pratinjau-dashboard) · [Latar Belakang](#latar-belakang) · [KPI per Halaman](#kpi-per-halaman) · [Fitur Dashboard](#fitur-dashboard) · [Alur Kerja](#alur-kerja) · [Dataset](#dataset) · [Teknologi](#teknologi) · [Instalasi](#menjalankan-secara-lokal)
+
+## Pratinjau Dashboard
+
+<p align="center"> <img src="assets/PowerBiDashboard1.gif" alt="Pratinjau Superstore Power BI Dashboard" width="100%"> </p>
+
+*Animasi singkat interaksi filter dan tampilan halaman **Executive Sales & Profit Overview** pada Microsoft Power BI Desktop.*
 
 ## Latar Belakang
 
